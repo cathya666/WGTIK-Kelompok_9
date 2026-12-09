@@ -1,4 +1,5 @@
-<img width="312" height="311" alt="image" src="https://github.com/user-attachments/assets/9f02d685-dffc-4cc6-a779-756ab46ab747" />
+<img width="307" height="306" alt="image" src="https://github.com/user-attachments/assets/64a45504-4e10-4f14-977c-3f5b0916ea6c" />
+
 # StuntCheck — AI-Powered Stunting Detection
 
 **StuntCheck** is an AI-powered application designed to help detect potential stunting in children based on their anthropometric measurements. By utilizing Machine Learning, StuntCheck analyzes children's growth data to identify potential stunting risks and provide an initial nutritional status prediction.
